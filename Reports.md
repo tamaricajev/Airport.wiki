@@ -1,1 +1,1 @@
-Welcome to the IS wiki!
+Weekly reports
