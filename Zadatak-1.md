@@ -1,1 +1,1 @@
-Zadatak1
+Uvodni sastanak
