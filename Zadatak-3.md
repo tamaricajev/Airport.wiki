@@ -1,4 +1,4 @@
-## 14. 11 - 23.11.
+## 14. 11 - 23. 11.
 ### 1. Tamara Tomić, 1046/2023  
 U okviru tekućeg zadatka odrađeno:
   
