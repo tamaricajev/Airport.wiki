@@ -42,14 +42,15 @@ Inicijalna podela zadataka:
 Za sve članove tima:
 - Detaljnija analiza sistema i izmena definisanih slučajeva upotrebe shodno tome.
 
-1. Tamara Tomić:
+
+1. ### **Tamara Tomić**:
 - Detaljan opis slučaja upotrebe ***održavanja aviona***.
 
-2. Tamara Đukić:
+2. ### **Tamara Đukić**:
 - Detaljan opis slučaja upotrebe ***obrada zahteva***.
 
-3. Tamara Jevtimijević:
+3. ### **Tamara Jevtimijević**:
 - Detaljan opis slučaja upotrebe ***rezervacija aerodroma***.
 
-4. Miloš Milaković:
+4. ### **Miloš Milaković**:
 - Detaljan opis slučaja upotrebe ***administrativni slučajevi upotrebe***.
