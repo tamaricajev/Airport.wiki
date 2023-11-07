@@ -7,9 +7,13 @@
 
 ### 2. Tamara Jevtimijević, 1045/2023
 ***U okviru tekućeg zadatka odrađeno:***
+* Opisan je slučaj upotrebe `Rezervacija aerodroma`;
+* Napravljen je i dodat dijagram aktivnosti za `Rezervaciju aerodroma`;
+* Ažuriran je *`airport.pdf`* fajl koji se odnosi na projekat - dodat uvod.
   
 ***Planirano za izradu narednog zadatka:***
-<br />
+* Razmisliti i prodiskutovati sa timom o analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
+* TODO
 
 ### 3. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
