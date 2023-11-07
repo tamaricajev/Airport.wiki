@@ -17,8 +17,8 @@ Informacioni sistem koji ćemo razvijati u okviru projekta će služiti za zapos
 3. *Pilot*
 4. *Mehaničar*
 5. *Službenik*
-6.. *Kontrola leta*
-7.. *Avio kompanija*
+6. *Kontrola leta*
+7. *Avio-kompanija*
 
 **Prepoznati slučajevi upotrebe**:
 
