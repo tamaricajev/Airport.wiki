@@ -17,15 +17,13 @@ Informacioni sistem koji ćemo razvijati u okviru projekta će služiti za zapos
 3. *Pilot*
 4. *Mehaničar*
 5. *Službenik*
-6. *Avion*
-7. *Kontrola leta*
-8. *Let*
-9. *Avio kompanija*
+6.. *Kontrola leta*
+7.. *Avio kompanija*
 
 **Prepoznati slučajevi upotrebe**:
 
 1. *Administrativni slučajevi upotrebe*:
-> - Unošenje/brisanje aviona u sistem.
+> - Unošenje/brisanje avio-kompanije u sistem.
 > - Unošenje/brisanje radnika u sistem.
 2. *Rezervacija aerodroma*
 3. *Praćenje letova*
