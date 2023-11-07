@@ -9,7 +9,7 @@
 ***U okviru tekućeg zadatka odrađeno:***
 * Opisan je slučaj upotrebe `Rezervacija aerodroma`;
 * Napravljen je i dodat dijagram aktivnosti za `Rezervaciju aerodroma`;
-* Ažuriran je *`airport.pdf`* fajl koji se odnosi na projekat - dodat uvod.
+* Ažuriran je *[airport.pdf](https://github.com/tamaricajev/IS/blob/main/airport.pdf)* fajl koji se odnosi na projekat - dodat uvod.
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
