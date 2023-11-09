@@ -1,4 +1,8 @@
 ## 04. 11 - 13. 11.
+### Timski:
+* Ažuriran je *[airport.pdf](https://github.com/tamaricajev/IS/blob/main/airport.pdf)* fajl koji se odnosi na projekat - prva analiza sistema.
+
+
 ### 1. Tamara Tomić, 1046/2023  
 ***U okviru tekućeg zadatka odrađeno:***
   
@@ -9,10 +13,11 @@
 ***U okviru tekućeg zadatka odrađeno:***
 * Opisan je slučaj upotrebe `Rezervacija aerodroma`;
 * Napravljen je i dodat dijagram aktivnosti za `Rezervaciju aerodroma`;
+* Napravljen je i dodat dijagram slučaja upotrebe `Rezervaciju aerodroma`;
 * Ažuriran je *[airport.pdf](https://github.com/tamaricajev/IS/blob/main/airport.pdf)* fajl koji se odnosi na projekat - dodat uvod.
   
 ***Planirano za izradu narednog zadatka:***
-* Razmisliti i prodiskutovati sa timom o analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
+* Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
 * TODO
 
 ### 3. Tamara Đukić, 1051/2023
