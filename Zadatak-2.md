@@ -4,9 +4,7 @@
 
 
 ### 1. Tamara Tomić, 1046/2023  
-***U okviru tekućeg zadatka odrađeno:***
-  
-***Planirano za izradu narednog zadatka:***
+**Koleginica je zbog opravdanih razloga morala da odustane od projekta.**
 <br />
 
 ### 2. Tamara Jevtimijević, 1045/2023
