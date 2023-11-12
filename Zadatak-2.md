@@ -22,6 +22,10 @@
 
 ### 3. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
+* Opisan slučaj upotrebe `Čekiranje putnika`
+* Opisan slučaj upotrebe `Čekiranje zaposlenih`
+* Dodat dijagram aktivnosti za `Čekiranje putnika`
+* Dodat dijagram aktivnosti za `Čekiranje zaposlenih`
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
