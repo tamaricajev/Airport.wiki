@@ -26,6 +26,12 @@
 
 ### 4. Miloš Milaković, 1052/2021
 ***U okviru tekućeg zadatka odrađeno:***
+* Opisan je slučaj upotrebe `Dodavanje avio-kompanije`;
+* Opisan je slučaj upotrebe `Brisanje avio-kompanije`;
+* Opisan je slučaj upotrebe `Dodavanje korisnika`;
+* Opisan je slučaj upotrebe `Brisanje korisnika`;
+* Napravljen je i dodat dijagram aktivnosti za `Dodavanje korisnika`;
+* Napravljen je i dodat dijagram aktivnosti za `Brisanje korisnika`;
   
 ***Planirano za izradu narednog zadatka:***
 <br />
