@@ -36,10 +36,10 @@
 ***U okviru tekućeg zadatka odrađeno:***
 * Opisan je slučaj upotrebe `Dodavanje avio-kompanije`;
 * Opisan je slučaj upotrebe `Brisanje avio-kompanije`;
-* Opisan je slučaj upotrebe `Dodavanje korisnika`;
-* Opisan je slučaj upotrebe `Brisanje korisnika`;
-* Napravljen je i dodat dijagram aktivnosti za `Dodavanje korisnika`;
-* Napravljen je i dodat dijagram aktivnosti za `Brisanje korisnika`;
+* Opisan je slučaj upotrebe `Dodavanje radnika`;
+* Opisan je slučaj upotrebe `Brisanje radnika`;
+* Napravljen je i dodat dijagram aktivnosti za `Dodavanje radnika`;
+* Napravljen je i dodat dijagram aktivnosti za `Brisanje radnika`;
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
