@@ -16,12 +16,17 @@
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
-* TODO
+* Detaljan opis slučaja upotrebe praćenje letova;
+* Detaljan opis slučaja upotrebe prijava kvara;
+* UML dijagram
 
 ### 3. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
   
 ***Planirano za izradu narednog zadatka:***
+* Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
+* Detaljan opis slučaja upotrebe poopravka kvara;
+* DFD dijagram.
 <br />
 
 ### 4. Miloš Milaković, 1052/2021
@@ -34,4 +39,7 @@
 * Napravljen je i dodat dijagram aktivnosti za `Brisanje korisnika`;
   
 ***Planirano za izradu narednog zadatka:***
+* Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
+* Detaljan opis slučaja upotrebe unošenje/brisanje potrebnih delova iz sistema;
+* BPMN dijagram.
 <br />
