@@ -29,7 +29,7 @@
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
-* Detaljan opis slučaja upotrebe poopravka kvara;
+* Detaljan opis slučaja upotrebe popravka kvara;
 * DFD dijagram.
 
 ### 4. Miloš Milaković, 1052/2021
