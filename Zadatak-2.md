@@ -17,7 +17,6 @@
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
 * Detaljan opis slučaja upotrebe praćenje letova;
-* Detaljan opis slučaja upotrebe prijava kvara;
 * UML dijagram
 
 ### 3. Tamara Đukić, 1051/2023
@@ -43,6 +42,6 @@
   
 ***Planirano za izradu narednog zadatka:***
 * Razmisliti i prodiskutovati sa timom o završnoj analizi sistema, prepoznatim entitetima i slučajevima upotrebe;
-* Detaljan opis slučaja upotrebe unošenje/brisanje potrebnih delova iz sistema;
+* Detaljan opis slučaja upotrebe održavanje aviona;
 * BPMN dijagram.
 <br />
