@@ -31,9 +31,7 @@ Informacioni sistem koji ćemo razvijati u okviru projekta će služiti za zapos
 > - Čekiranje putnika.
 > - Čekiranje zaposlenih.
 5. *Održavanje aviona*
-> - Prijava kvara.
-> - Popravka kvara.
-> - Unošenje/brisanje potrebnih delova u sistem.
+6. *Popravka aviona*
 <br />
 
 Inicijalna podela zadataka:
