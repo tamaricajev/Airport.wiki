@@ -2,6 +2,8 @@
 
 ### 1. Tamara Jevtimijević, 1045/2023  
 ***U okviru tekućeg zadatka odrađeno:***
+* Detaljan opis slučaja upotrebe `praćenje letova`.
+* Popravljen dijagram slučaja upotrebe celog sistema.
   
 ***Planirano za izradu narednog zadatka:***
 <br />
