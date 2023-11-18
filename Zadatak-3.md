@@ -16,10 +16,9 @@
 
 ### 3. Miloš Milaković, 1052/2021
 ***U okviru tekućeg zadatka odrađeno:***
-
-Opisan je slučaj upotrebe Održavanje Aviona;
-Napravljen je i dodat BPMN dijagram saradnje za Dodavanje Avio-Kompanije;
-Napravljen je i dodat BPMN dijagram procesa za Održavanje Aviona;
+* Opisan je slučaj upotrebe Održavanje Aviona;
+* Napravljen je i dodat BPMN dijagram saradnje za Dodavanje Avio-Kompanije;
+* Napravljen je i dodat BPMN dijagram procesa za Održavanje Aviona;
 
 ***Planirano za izradu narednog zadatka:***
 <br />
