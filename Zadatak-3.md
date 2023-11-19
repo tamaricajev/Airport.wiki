@@ -7,6 +7,7 @@
 ***U okviru tekućeg zadatka odrađeno:***
 * Detaljan opis slučaja upotrebe `praćenje letova`.
 * Popravljen `dijagram slučaja upotrebe` celog sistema.
+* `Dijagram sekvenci` za slučaj upotrebe `rezervacija aerodroma (piste)`.
   
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
