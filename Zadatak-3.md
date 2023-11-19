@@ -1,4 +1,7 @@
 ## 14. 11 - 23. 11.
+### Timski:
+
+<br />
 
 ### 1. Tamara Jevtimijević, 1045/2023  
 ***U okviru tekućeg zadatka odrađeno:***
