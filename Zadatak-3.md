@@ -6,12 +6,14 @@
 * Popravljen dijagram slučaja upotrebe celog sistema.
   
 ***Planirano za izradu narednog zadatka:***
+* Model baze podataka i odgovarajući dijagram.
 <br />
 
 ### 2. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
   
 ***Planirano za izradu narednog zadatka:***
+* Model baze podataka i odgovarajući dijagram.
 <br />
 
 ### 3. Miloš Milaković, 1052/2021
@@ -21,4 +23,5 @@
 * Napravljen je i dodat BPMN dijagram procesa za Održavanje Aviona;
 
 ***Planirano za izradu narednog zadatka:***
+* Model baze podataka i odgovarajući dijagram.
 <br />
