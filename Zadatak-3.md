@@ -11,6 +11,8 @@
 
 ### 2. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
+* Detaljan opis slučaja upotrebe `popravka aviona`.
+* Napravljen dijagram konteksta.
   
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
