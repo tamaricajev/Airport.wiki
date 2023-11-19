@@ -6,7 +6,7 @@
 ### 1. Tamara Jevtimijević, 1045/2023  
 ***U okviru tekućeg zadatka odrađeno:***
 * Detaljan opis slučaja upotrebe `praćenje letova`.
-* Popravljen dijagram slučaja upotrebe celog sistema.
+* Popravljen `dijagram slučaja upotrebe` celog sistema.
   
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
@@ -15,7 +15,7 @@
 ### 2. Tamara Đukić, 1051/2023
 ***U okviru tekućeg zadatka odrađeno:***
 * Detaljan opis slučaja upotrebe `popravka aviona`.
-* Napravljen dijagram konteksta.
+* Napravljen `dijagram konteksta`.
   
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
@@ -23,9 +23,9 @@
 
 ### 3. Miloš Milaković, 1052/2021
 ***U okviru tekućeg zadatka odrađeno:***
-* Opisan je slučaj upotrebe `Održavanje Aviona`;
-* Napravljen je i dodat BPMN dijagram saradnje za Dodavanje Avio-Kompanije;
-* Napravljen je i dodat BPMN dijagram procesa za Održavanje Aviona;
+* Opisan je slučaj upotrebe `održavanje aviona`;
+* Napravljen je i dodat `BPMN dijagram saradnje` za `dodavanje avio-kompanije`;
+* Napravljen je i dodat `BPMN dijagram procesa` za `održavanje aviona`;
 
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
