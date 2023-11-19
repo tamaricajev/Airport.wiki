@@ -8,6 +8,7 @@
 * Detaljan opis slučaja upotrebe `praćenje letova`.
 * Popravljen `dijagram slučaja upotrebe` celog sistema.
 * `Dijagram sekvenci` za slučaj upotrebe `rezervacija aerodroma (piste)`.
+* `Dijagram sekvenci` za slučaj upotrebe `čekiranje zaposlenih`.
   
 ***Planirano za izradu narednog zadatka:***
 * Model baze podataka i odgovarajući dijagram.
