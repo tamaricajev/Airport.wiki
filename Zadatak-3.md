@@ -1,8 +1,6 @@
 ## 14. 11 - 23. 11.
 ### Timski: 
-* DFD - dijagram nivoa 0.
-
-<br />
+* `DFD - dijagram nivoa 0.`
 
 ### 1. Tamara Jevtimijević, 1045/2023  
 ***U okviru tekućeg zadatka odrađeno:***
