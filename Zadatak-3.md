@@ -1,5 +1,6 @@
 ## 14. 11 - 23. 11.
-### Timski: DFD - dijagram nivoa 0.
+### Timski: 
+* DFD - dijagram nivoa 0.
 
 <br />
 
