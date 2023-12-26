@@ -7,4 +7,3 @@ Weekly reports:
 - [03. 12 - 08. 12.](https://github.com/tamaricajev/IS/wiki/Zadatak-5)
 - [09. 12 - 15. 12.](https://github.com/tamaricajev/IS/wiki/Zadatak-6)
 - [16. 12 - 25. 12.](https://github.com/tamaricajev/IS/wiki/Zadatak-7)
-- [25. 12 - 27. 12.](https://github.com/tamaricajev/IS/wiki/Zadatak-8)
