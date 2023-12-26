@@ -4,6 +4,7 @@
 - Pravljenje funkcionalnog prototipa stranice `Registracija - Sign Up`;
 - Validacija stranica `Registracija - Sign Up` i `Logovanje - Login`;
 - Pravljenje funkcionalnog prototipa `Home` stranice za `Administratora iz sektora zaposlenih`;
+- Snimljen i postavljen `demo` snimak projekta.
 
 ***Planirano za izradu narednog zadatka:***
 - Odbrana projekta
