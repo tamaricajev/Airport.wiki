@@ -4,6 +4,7 @@
 - Pravljenje funkcionalnog prototipa stranice Registracija
 - Pravljenje funkcionalnog protoipa Home stranice za Administratora iz sektora zaposlenih
 - Dodavanje potrebne validacije
+
 ***Planirano za izradu narednog zadatka:***
 - Odbrana projekta
 <br />
@@ -13,6 +14,7 @@
 - Pravljenje funkcionalnog prototipa stranice Dodavanje Zaposlenih
 - Pravljenje funkcionalnog prototipa stranice Dodavanje Avio Kompanija
 - Dodavanje potrebne validacije
+
 ***Planirano za izradu narednog zadatka:***
 - Odbrana projekta
 <br />
@@ -22,6 +24,7 @@
 - Pravljenje funkcionalnog prototipa stranice Login
 - Pravljenje funkcionalnog protoipa Home stranice za Administratora iz sektora avio kompanija
 - Omogućavanje menjanje slika
+
 ***Planirano za izradu narednog zadatka:***
 - Odbrana projekta
 <br />
